@@ -313,3 +313,22 @@ footer>a:active,
     color: black;
     background-color: white;
 }
+
+.return_to_top_au
+{
+    color: black;
+    font-weight: bold;
+}
+
+.return_to_top_au:hover {
+    font-style: italic;
+}
+
+.return_to_top_au:visited {
+    color: var(--light-green)
+}
+
+.return_to_top_au:active {
+    color: var(--dark-green);
+    background-color: black;
+}
