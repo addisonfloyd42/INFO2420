@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Home: Rent-A-Pet</title>
+    <script src="./myscripts.js"></script>
+    <link rel="stylesheet" href="./stylesheets/color_palette.css">
+    <link rel="stylesheet" href="./stylesheets/mystyles.css">
+</head>
+
+<body>
+    <div id="main_content">
+
+        <header>
+            <div id="background_header"></div>
+            <a href="./index.html" onmouseover="document.getElementById('logo').src='images/Logo2.png';"
+                onmouseout="document.getElementById('logo').src='images/Logo1.png';">
+                <img src="images/Logo1.png" alt="Logo" id="logo"></a>
+            <a href="./index.html" id="header_img_link">
+                <img id="main_header_image" src="images/RentAPetMastheadSmall.png" alt="Header Image">
+            </a>
+            <nav id="header_nav">
+                <a class="header_link" href="about:blank">Home</a>
+                <a class="header_link" href="about:blank">About Us</a>
+                <a class="header_link" href="about:blank">Tributes</a>
+                <a class="header_link" href="about:blank">Survey</a>
+                <a class="header_link" href="about:blank">Favorites</a>
+            </nav>
+        </header>
+        <section>
+            <h1>Welcome to Rent A Pet!</h1>
+                <p>If you love to interact with pets like we do, you should enjoy looking around this site. Take a look
+                    at our Pet Profiles and take the opportunity to complete our survey.</p>
+            <article>
+                <h2>Some of our Pets</h2>
+                <div id="thumbs">
+                    <img src="images/thumbnails/Image1Sm.jpg" alt="Dog doing Trick" onmouseover="swapImage(0);">
+                    <img src="images/thumbnails/Image2Sm.jpg" alt="Two hunting Dogs" onmouseover="swapImage(1);">
+                    <img src="images/thumbnails/Image3Sm.jpg" alt="Dog and two kids" onmouseover="swapImage(2);">
+                    <img src="images/thumbnails/Image4Sm.jpg" alt="Woman and Dog" onmouseover="swapImage(3);">
+
+                </div>
+                <div id="carousel_img_div">
+
+                    <img id="theImage" src="images/fullsize/Image1Lg.jpg" alt="Dog doing trick">
+                    <h3 id="bottomText">Man holding his Snake</h3>
+                </div>
+            </article>
+            <hr>
+            <article>
+                <h2>Tributes</h2>
+                <div id="tribute_container">
+                    <img src="images/BirdDogSmall.jpg" alt="A dog and a bird." id="trib_image">
+                    <p>
+                        My name is Bessie Anderson and I currently live in a retirement community that has a prohibition
+                        on pets. I really wanted to have a small dog that I could take out for walks, but I thought it
+                        was not possible. Then I heard...
+                        <a href="#">more >></a>
+                    </p>
+                </div>
+            </article>
+        </section>
+    <footer>
+        <a id="email_webmaster" href="mailto:alfunnybones@gmail.com">Email the Webmaster</a>
+        <p>This web site has been created solely for educational purposes.</p>
+        <hr>
+        <a href="#" class="return_to_top" style="margin: 0;">Return to Top</a>
+    </footer>
+    </div>
+
+</body>
+
+</html>
